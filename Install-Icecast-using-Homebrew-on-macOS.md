@@ -15,7 +15,9 @@ Run `brew install icecast` in Terminal.
 
 Get a default [icecast.xml](https://dl.dropbox.com/s/nacx8ohn870ba08/icecast.xml) file.
 
-Start by ONLY changing all the password, leave the default settings to start with.
+Start by ONLY changing all the password, leave the default settings.
 
-Start the Icecast server by running `icecast -c icecast.xml` from Terminal
+Start the Icecast server by running `icecast -c icecast.xml` from Terminal.
+
+Check the status of the server from Icecast's admin page: [http://localhost:8000/admin/](http://localhost:8000/admin/).
 
