@@ -21,3 +21,7 @@ Start the Icecast server by running `icecast -c icecast.xml` from Terminal.
 
 Check the status of the server from Icecast's admin page: [http://localhost:8000/admin/](http://localhost:8000/admin/).
 
+## Configure router
+
+Open the appropriate ports on the router, in this case port 8000 (just TCP should be fine, leave UDP alone).
+
