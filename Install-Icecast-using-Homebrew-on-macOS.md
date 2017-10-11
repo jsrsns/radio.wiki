@@ -4,5 +4,7 @@
 
 Paste at Terminal prompt.
 
+More info: https://brew.sh
 
 ## Install Icecast
+
